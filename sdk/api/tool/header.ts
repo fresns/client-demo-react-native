@@ -11,7 +11,7 @@ import { hash_sha256 } from "../../utilities/sha256";
 
 /**
  * Headers
- * https://docs.fresns.com/clients/reference/headers.html
+ * https://docs.fresns.org/clients/reference/headers.html
  */
 export async function getHeaders(): Promise<Record<string, string>> {
   const now = new Date(); // Get device local time

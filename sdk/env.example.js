@@ -13,9 +13,9 @@ const env = {
   appId: 'App ID',
   appKey: 'App Key',
 
-  enableSharePoster: false, // Plugin https://marketplace.fresns.com/open-source/detail/SharePoster
+  enableSharePoster: false, // Plugin https://apps.fresns.org/detail/SharePoster
 
-  clientPlatformId: 11, // Platforms https://docs.fresns.com/clients/reference/dictionary/platforms.html
+  clientPlatformId: 11, // Platforms https://docs.fresns.org/clients/reference/dictionary/platforms.html
   clientVersion: '1.0.0',
   email: '', // admin and feedback email
 }

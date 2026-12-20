@@ -1,4 +1,4 @@
-<p align="center"><a href="https://fresns.org" target="_blank"><img src="https://assets.fresns.com/images/logos/fresns.png" width="300"></a></p>
+<p align="center"><a href="https://fresns.org" target="_blank"><img src="https://assets.fresns.org/images/logos/fresns.png" width="300"></a></p>
 
 <p align="center">
 <img src="https://img.shields.io/packagist/dependency-v/fresns/fresns/php" alt="PHP">
@@ -13,8 +13,8 @@ Fresns is a free and open source social network service software, a general-purp
 - Database support `MySQL`, `MariaDB`, `PostgreSQL`, `SQL Server`, `SQLite`
 - [Click to discover the 16 features of Fresns](https://fresns.org/intro/features.html)
 - Users should read the [installation](https://fresns.org/guide/install.html) and [operating](https://fresns.org/intro/operating.html) documentation.
-- Extensions developers should read the [extension documentation](https://docs.fresns.com/open-source/) and [database structure](https://docs.fresns.com/open-source/database/).
-- For client developers (web or app), please read the [API reference](https://docs.fresns.com/clients/api/) documentation.
+- Extensions developers should read the [extension documentation](https://docs.fresns.org/extensions/) and [database structure](https://docs.fresns.org/extensions/database/).
+- For client developers (web or app), please read the [API reference](https://docs.fresns.org/clients/api/) documentation.
 
 ## Framework
 
@@ -24,7 +24,7 @@ SDK: [https://github.com/fresns/client-sdk-react-native](https://github.com/fres
 
 ## Instructions for use
 
-Duplicate the `env.example.js` file from the `/sdk/` directory into the root directory, renaming it to `env.js`. Then, populate your configuration details ([public key](https://docs.fresns.com/clients/sdk/#api-key)) as specified within the file.
+Duplicate the `env.example.js` file from the `/sdk/` directory into the root directory, renaming it to `env.js`. Then, populate your configuration details ([public key](https://docs.fresns.org/clients/sdk/#api-key)) as specified within the file.
 
 ## Contributing
 
